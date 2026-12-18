@@ -14,11 +14,11 @@
 		<flag name="netcat">Enable installing TLS-enabled nc(1)</flag>
 	</use>
 	<upstream>
-		<changelog>http://www.libressl.org/releases.html</changelog>
+		<changelog>https://www.libressl.org/releases.html</changelog>
 		<bugs-to>
-			https://github.com/libressl-portable/portable/issues
+			https://github.com/libressl/portable/issues
 		</bugs-to>
-		<remote-id type="github">libressl-portable/portable</remote-id>
+		<remote-id type="github">libressl/portable</remote-id>
 	</upstream>
 	<slots>
 		<slot name="0">
