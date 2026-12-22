@@ -1,0 +1,12 @@
+--- a/lib/libzutil/zutil_import.c
++++ b/lib/libzutil/zutil_import.c
+@@ -1570,7 +1570,9 @@
+ zpool_open_task(void *arg)
+ {
+ 	zpool_open_func(arg);
++#ifndef LIBRESSL_VERSION_NUMBER
+ 	OPENSSL_thread_stop();
++#endif
+ }
+ 
+ /*
